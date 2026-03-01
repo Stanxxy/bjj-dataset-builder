@@ -1,0 +1,6 @@
+yt-dlp>=2024.0
+opencv-python-headless>=4.8
+numpy
+requests
+python-dotenv
+tqdm
